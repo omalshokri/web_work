@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة مساق تصميم الويب</title>
+    <style>
+        :root {
+            --primary: #4f46e5;      /* اللون الأساسي - Indigo */
+            --bg: #f8fafc;           /* لون الخلفية */
+            --text: #1e293b;         /* لون النص */
+            --border: #e2e8f0;       /* لون الحدود */
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            line-height: 1.7;
+            color: var(--text);
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: var(--bg);
+        }
+
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 2.5rem 1rem;
+            text-align: center;
+            border-radius: 16px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.4rem;
+            margin-top: 0;
+        }
+
+        .lecture-title {
+            font-weight: bold;
+            color: #475569;
+            display: block;
+            margin: 15px 0 10px;
+            padding-right: 10px;
+            border-right: 3px solid var(--primary);
+        }
+
+        ul { list-style: none; padding: 0; }
+
+        li {
+            padding: 12px;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        li:hover { background-color: #f9f9f9; }
+
+        a { color: var(--primary); text-decoration: none; font-weight: 500; }
+        a:hover { text-decoration: underline; }
+
+        .badge {
+            padding: 3px 10px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-left: 8px;
+        }
+
+        .badge-theory { background: #fee2e2; color: #991b1b; }      /* أحمر خفيف للنظري */
+        .badge-practical { background: #dcfce7; color: #166534; }   /* أخضر خفيف للعملي */
+    </style>
+</head>
+<body>
+    <header>
+        <h1>مختبر تصميم الويب</h1>
+        <p>تعلم بناء المواقع خطوة بخطوة</p>
+    </header>
+
+    <section id="curriculum" class="card">
+        <h2>خارطة طريق المساق</h2>
+        <a href="https://docs.google.com/document/d/123w6KRMERJUiNa2HMn9-reEdkjgACs_5D__5lSSOGUE/edit?usp=sharing" target="_blank">📄 استعراض الخطة الدراسية</a>
+    </section>
+
+    <section id="lab-exercises" class="card">
+        <h2>السجل العملي للمحاضرات</h2>
+        
+        <div class="lecture-group">
+            <span class="lecture-title">المحاضرة 01: عالم الإنترنت والويب</span>
+            <ul>
+                <li><span class="badge badge-theory">نظري</span> <a href="01/index.html">مفاهيم الإنترنت والويب الأساسية</a></li>
+            </ul>
+        </div>
+
+        <div class="lecture-group">
+            <span class="lecture-title">المحاضرة 02: أساسيات لغة HTML</span>
+            <ul>
+                <li><span class="badge badge-practical">عملي</span> <a href="02/ex1-html-architecture/index.html">بناء هيكل الصفحة الأساسي</a></li>
+                <li><span class="badge badge-practical">عملي</span> <a href="02/ex2-headers-paragraph/index.html">العناوين والفقرات النصية</a></li>
+            </ul>
+        </div>
+
+        <div class="lecture-group">
+            <span class="lecture-title">المحاضرة 03: الوسائط، النماذج، والربط</span>
+            <ul>
+                <li><span class="badge badge-practical">عملي</span> <a href="03/ex1-media/index.html">إدراج الصور والفيديو</a></li>
+                <li><span class="badge badge-practical">عملي</span> <a href="03/ex2-forms/index.html">نماذج إدخال البيانات (Forms)</a></li>
+                <li><span class="badge badge-practical">عملي</span> <a href="03/ex3-links-frams-first%20project/index.html">الروابط والإطارات والمشروع التطبيقي الأول</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="learning-resources" class="card">
+        <h2>مصادر إضافية للمطورين</h2>
+        <ul>
+            <li><a href="https://www.w3schools.com/html/" target="_blank">W3Schools: المرجع السريع لوسوم HTML</a></li>
+            <li><a href="https://developer.mozilla.org/ar/docs/Web/HTML" target="_blank">MDN: الدليل العميق لمطوري الويب (بالعربي)</a></li>
+        </ul>
+    </section>
+
+    <footer style="margin-top: 50px; text-align: center; color: #777;">
+        <hr>
+        <p>&copy; 2025 قسم تكنولوجيا المعلومات - الكلية الجامعية للعلوم التطبيقية</p>
+    </footer>
+</body>
+</html>
