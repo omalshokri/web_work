@@ -1,0 +1,22 @@
+    h1{
+            color: red;
+        }
+
+    .test_text{
+        color: green;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    #my_card{
+        background-color: lightblue;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    div p{
+        color: blue ;
+    }
+
+    h2.test_text{
+        color: purple;
+    }

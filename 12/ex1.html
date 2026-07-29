@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مقدمة في JavaScript</title>
+</head>
+<body>
+
+    <h1 id="title">أهلا بك في موقعي!</h1>
+
+    <button onclick="sayHello()">اضغط هنا</button>
+
+
+
+
+    <script>
+        
+        function sayHello(){
+
+            let visitorName = prompt('ما اسمك؟');
+
+            let myTitle = document.getElementById('title');
+
+            myTitle.innerText = "أهلا بك في موقعي يا "  + visitorName ;
+
+        }
+
+
+    </script>
+    
+</body>
+</html>

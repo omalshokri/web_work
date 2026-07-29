@@ -1,0 +1,333 @@
+
+*{
+    box-sizing: border-box; margin: 0; padding: 0;
+}
+
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #fafbfc;
+    color: #0f172a;
+    line-height: 1.5;
+}
+
+.text-right{text-align: right;}
+.text-left{text-align: left;}
+.font-bold{font-weight: 600;}
+.border-b{
+    border-bottom: 1px solid #e2e8f0;
+}
+.border-bb{
+    border-bottom: 1px solid #cfd8e3;
+}
+.text-muted{color: #64748b;}
+.text-xs{font-size: 0.9rem;}
+.h2{font-size: 1.25rem; font-weight: 700;}
+
+.flex-between{display: flex; justify-content: space-between;align-items: center;}
+.flex-center{display: flex; align-items: center;} 
+.gap-1{gap: 0.5rem;}
+.gap-2{gap: 0.75rem;}
+.gap-3{gap: 1.25rem;}
+
+.grid-2{display: grid; grid-template-columns: 1fr 1fr;}
+
+.p-2{
+    padding: 1rem;
+}
+.py-2{
+    padding-bottom: 0.5rem;padding-top: 0.5rem;
+}
+.py-3{
+    padding-bottom: 1.25rem;padding-top: 1.25rem;
+}
+
+.my-4{margin-top: 2rem !important; margin-bottom: 2rem !important;}
+.mb-2{margin-bottom: 0.75rem;}
+.mb-3{margin-bottom: 1.25rem;}
+.mt-3{margin-top: 1.25rem;}
+
+.container{
+    max-width: 1100px; /* ✔️ صحيح: يتمدد حتى 1100px وينكمش على الهواتف */
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.navbar{
+    background-color: #ffffff;
+}
+
+.logo-icon{
+    width: 28px;
+    height: 28px;
+    background-color: #4f46e5;
+    border-radius: 6px;
+}
+
+.btn-icon{
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.nav-links{
+    transition: all 0.5s ease;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #64748b;
+    font-size: 0.875rem;
+    padding: 0.25rem 0.5rem;
+}
+
+.nav-links a.active{
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.nav-links a:hover{
+    color: #27314a;
+    border-radius: 6px;
+}
+
+.avatar{
+    width: 32px;
+    height: 32px;
+    background-color: #4f46e5;
+    border-radius: 50%;
+}
+
+.menu{display: none;}
+
+.page-header{
+    background-color: #ffffff;
+}
+
+.company-logo{
+    width: 40px;
+    height: 40px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn{
+    padding: 0.45rem 0.9rem ;
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    transition: all 0.2s;
+}
+.btn-primary{
+    background-color: #4f46e5;
+    color: #ffffff;
+}
+.btn-primary:hover { background: #4338ca; }
+
+.btn-secondary{background-color: transparent; color: #0f172a;}
+.btn-secondary:hover{background-color: #e3e6eb;}
+
+.btn-icon{padding:0.25rem;}
+.btn-icon:hover{background-color: #e3e6eb;}
+
+.main-page{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1.5rem;
+    align-items: start
+}
+
+.summary{
+    grid-column: 3;
+}
+.details{
+    grid-row: 1/ span 2;
+    grid-column: 1/span 2;
+
+    padding: 3rem;
+}
+.activity{
+    grid-column: 3;
+    
+}
+
+.card{
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    /* padding: 1.25rem; */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+.crad-sidebar{background-color: #f8fafc;}
+.card-title{font-size: 1rem; font-weight: 600;}
+
+.price{font-size: 1rem; font-weight: 600; margin: 0.5rem 0;}
+
+.badge{
+    padding: 0.15rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.badge-success{
+ background-color: #e5f3e4;
+ color: #479841;
+ border: 1px solid #a9cca7;
+}
+
+.icon{
+    width: 24px;
+    height: 24px;
+    text-align: center;
+}
+
+.icon-muted{
+    color: #acb7c6;
+}
+
+.btn-download{
+    background-color: transparent !important;
+}
+.btn-download:hover{
+    color: #5120e3;
+}
+
+.table-responsive{overflow-x: auto; margin-top: 1rem;}
+.data-table { width: 100%; border-collapse:collapse; font-size: 0.875rem; }
+.data-table th,td{
+    padding: 0.75rem 0.5rem;
+}
+
+.data-table .expand{
+    width: 100% !important;
+}
+
+.timeline{
+    display: flex; flex-direction: column;
+}
+.timeline-item{
+    display: flex;
+    min-height: 48px;
+    gap: 0.5rem;
+
+    
+}
+.timeline-date{
+    flex-shrink:0;
+}
+.item-content{
+    font-size: 0.875rem;
+    flex-grow: 1;
+}
+.marker{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 6px;
+    width: 24px;
+    flex-shrink: 0;
+
+}
+.dot{
+    width: 8px ;
+    height: 8px;
+    background-color: #eef0f4;
+    border-radius: 50%;
+    border: 1px solid #cfd8e3;
+}
+
+.dot-success{
+    background-color: #16a34a;
+    box-shadow: 0 0 0 3px #dcfce7;
+}
+
+.line{
+    width: 1px;
+    background-color: #d3dae3;
+    flex-grow: 1;
+    margin-top: 0.25rem;
+}
+
+.comment{
+    display: flex;
+    gap:  1rem;
+}
+
+.comment-avatar{
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+textarea{
+      /* حذف الحدود التلقائية والخلفية البيضاء */
+  border: none;
+  background: none;
+  outline: none; /* حذف الإطار الأزرق/الأسود عند الضغط على الحقل */
+  
+  /* تصفير الحواف والظلال الافتراضية في هواتف آيفون وأندرويد */
+  appearance: none;
+  -webkit-appearance: none;
+  border-radius: 0;
+  box-shadow: none;
+  
+  /* تخصيص الخط والمساحة الداخلية بحرية */
+  font-family: inherit;
+  font-size: 16px; /* يمنع الهواتف من عمل زووم تلقائي */
+  padding: 0;
+  margin: 0;
+  resize: none;
+}
+
+.form{
+    padding: 1rem;
+    border: 1px solid #cfd8e3;
+    border-radius: 12px;
+    flex-grow: 1;
+    font-size: 0.8rem;
+}
+
+.form .btn-secondary{
+    border: 1px solid #cfd8e3
+}
+
+.truncate{
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    max-width: 0;
+}
+
+.show-on-mobile{display: none;}
+
+@media(max-width: 768px){
+    .main-page , .grid-2{
+        grid-template-columns: 1fr;
+    }
+
+    .summary, .activity , .details{
+        grid-column: auto;
+        grid-row: auto;
+        
+    }
+
+    .details{
+        padding: 1rem;
+    }
+
+    .nav-links{
+        display: none;
+    }
+
+    .menu{display: inline-block;}
+
+}
+
+

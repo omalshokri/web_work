@@ -1,0 +1,13 @@
+div p {
+    border: 2px solid;
+    margin: 0px;
+    width: 300px;
+    padding: 12px;
+    margin: auto;
+    text-align: center;
+    font-size: 24px;
+}
+
+.section1 {
+    width: 100%;
+}

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body >
+    <h1>موقعي الشخصي</h1>
+    <p>مرحباً بك في موقعي. اضغط على الزر بالأسفل لتغيير الإضاءة.</p>
+    
+    <button onclick="changeTheme()">تغيير الوضع 🌙/☀️</button>
+
+    <script>
+
+        function changeTheme(){
+            let pageBody = document.querySelector('body');
+
+            pageBody.classList.toggle('dark');
+        }
+
+    </script>
+</body>
+</html>

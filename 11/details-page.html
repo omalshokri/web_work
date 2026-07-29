@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="mystyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>تفاصيل الفاتورة</title>
+</head>
+<body>
+
+    <header class="navbar py-2 border-b">
+        <div class="container flex-between">
+            <div class="flex-center gap-2">
+                <div class="menu">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+                <div class="logo-icon"></div>
+            </div>
+
+            <div class="nav-links">
+                <a href="#" class="active">الرئيسية</a>
+                <a href="#" class="">الفواتير</a>
+                <a href="#" class="">تواصل معنا</a>
+            </div>
+            <div class="flex-center gap-2">
+                <button class="btn-icon">
+                    <i class="fa-solid fa-bell"></i>
+                </button>
+                <div class="avatar"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- رأس الصفحة والعنوان -->
+    <section class="page-header py-3 border-b ">
+        <div class="container flex-between">
+            <div class="flex-center gap-1">
+                <div class="company-logo">📚</div>
+                <div>
+                    <span class="text-muted text-xs">فاتورة #209926</span>
+                    <h2 class="h2">Tuple, inc</h2>
+                </div>
+            </div>
+            <div class="flex-center gap-1">
+                <button class="btn btn-secondary">نسخ الرابط</button>
+                <button class="btn btn-secondary">تعديل</button>
+                <button class="btn btn-primary">إرسال</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- البطاقات: الملخص، الفاتورة ، الانشطة  -->
+    <main class="container main-page my-4">
+        
+        <aside class="summary">
+            <div class="card crad-sidebar">
+                <div class="border-b p-2">
+                    <h2 class="card-title">المبلغ</h2>
+                    <div class="flex-between ">
+                        <p class="price">$10,560.00</p>
+                        <span class="badge badge-success">مدفوع</span>
+                    </div>
+                </div>
+
+                <div class="border-b p-2">
+                    <div class="flex-center gap-3 py-2">
+                        <div class="icon icon-muted"><i class="fa-solid fa-circle-user"></i></div>
+                        <p>أحمد علي</p>
+                    </div>
+                    <div class="flex-center gap-3 py-2">
+                        <div class="icon icon-muted"><i class="fa-solid fa-calendar-days"></i></div>
+                        <p class="text-muted text-xs">31 / 1 / 2026</p>
+                    </div>
+                    <div class="flex-center gap-3 py-2">
+                        <div class="icon icon-muted"><i class="fa-solid fa-credit-card"></i></div>
+                        <p class="text-muted text-xs">الدفع ببطاقة الإئتمان</p>
+                    </div>
+                </div>
+
+                <div class="py-2">
+                    <button class="btn btn-secondary btn-download">
+                        تنزيل الفاتورة
+                     <span style="padding: 0 8px;" class="icon-muted"><i class="fa-solid fa-download"></i></span>
+                    </button>
+                    
+                </div>
+                
+            </div>
+        </aside>
+        
+        <section class="details card">
+            <h2 class="card-title">تفاصيل الفاتورة</h2>
+            <div class="grid-2 gap-3 border-b py-3">
+                <div class="text-xs">
+                <p><span class="text-muted"> تاريخ الإصدار</span> 23 / 1 / 2026</p>
+                </div>
+                <div class="text-xs">
+                    <p><span class="text-muted"> تاريخ الاستحقاق</span> 23 / 1 / 2026</p>
+                </div>
+            </div>
+
+            <div class="grid-2 gap-3 py-3 mb-3">
+                <div class="text-xs">
+                    <p  class="mb-2"><strong>من</strong></p>
+                    <strong>Acme, Inc.</strong><br>
+                    <p class="text-muted"> 7363 Cynthia Pass
+Toronto, ON N3Y 4H8</p>
+                </div>
+                <div class="text-xs">
+                    <p  class="mb-2"><strong>إلى</strong></p>
+                    <strong>Tuple, Inc</strong><br>
+                    <p class="text-muted">886 Walter Street
+New York, NY 12345</p>
+                </div>
+                </div>
+            </div>
+
+            <div class="table-responsive">
+                <table class="data-table mt-3">
+                    <thead>
+                        <tr class="border-bb">
+                            <th class="text-right expand">المشروع</th>
+                            <th class="text-left hour">الساعات</th>
+                            <th class="text-left price">السعر</th>
+                            <th class="text-left">الإجمالي</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b">
+                            <td class="truncate">
+                                <strong>إعادة تصميم الشعار</strong>
+                                <p class="text-muted text-xs">تصميم شعار جديد ودليل الهوية البصرية.</p>
+                            </td>
+                            <td class="text-left hour">20.0</td>
+                            <td class="text-left price">$100.00</td>
+                            <td class="text-left">$2,000.00</td>
+                        </tr>
+                        <tr class="border-b">
+                            <td class="truncate">
+                                <strong>تطوير الموقع الإلكتروني</strong>
+                                <p class="text-muted text-xs">برمجة وتصميم موقع الشركة الجديد بالكامل.</p>
+                            </td>
+                            <td class="text-left hour">52.0</td>
+                            <td class="text-left price">$100.00</td>
+                            <td class="text-left">$5,200.00</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr >
+                            <td colspan="3" class="text-left ">المجموع الفرعي</td>
+                            <td class="text-left">$8,400.00</td>
+                        </tr>
+                        <tr >
+                            <td colspan="3" class="text-left ">الضريبة</td>
+                            <td class="text-left">$2,160.00</td>
+                        </tr>
+                        <tr class="total-row">
+                            <td colspan="3" class="text-left font-bold ">الإجمالي النهائي</td>
+                            <td class="text-left font-bold">$10,560.00</td>
+                        </tr>
+                    </tfoot>
+                    
+                </table>
+
+            </div>
+
+        </section>
+        <section class="activity "> 
+            <h2 class="card-title">الانشطة</h2>
+            <div class="timeline mt-3">
+
+                <div class="timeline-item">
+
+                    <div class="marker">
+                        <div class="dot"></div>
+                        <div class="line"></div>
+                    </div>
+
+                    <div class="item-content ">
+                        <p class="text-muted"><strong>احمد علي</strong> أنشأ هذه الفاتورة.
+                            أنشأ هذه الفاتورة.
+                            أنشأ هذه الفاتورة.
+                            أنشأ هذه الفاتورة.
+                        </p>
+                    </div>
+
+                    <div class="timeline-date">
+                        <p class="text-muted">7d ago</p>
+                    </div>
+                    
+
+                </div>
+
+                 <div class="timeline-item">
+
+                    <div class="marker">
+                        <div class="dot"></div>
+                        <div class="line"></div>
+                    </div>
+
+                    <div class="item-content ">
+                        <p class="text-muted">أنشأ هذه الفاتورة.
+                    
+                        </p>
+                    </div>
+
+                    <div class="timeline-date">
+                        <p class="text-muted">7d ago</p>
+                    </div>
+                    
+
+                </div>
+
+                <div class="timeline-item">
+
+                    <div class="marker">
+                        <div class="dot dot-success"></div>
+                       
+                    </div>
+
+                    <div class="item-content ">
+                        <p class="text-muted"><strong>احمد علي</strong> أنشأ هذه الفاتورة.
+                        </p>
+                    </div>
+
+                    <div class="timeline-date">
+                        <p class="text-muted">7d ago</p>
+                    </div>
+                    
+                </div>
+
+               
+
+            </div>
+
+            <div class="comment">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1769917204803-9f01b2ab503d?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""
+                        class="comment-avatar">
+                </div>
+
+                <div class="form">
+                    <textarea placeholder="اترك تعليقاً"></textarea>
+                    <div class="flex-between">
+
+                        <div class="flex-center gap-1">
+                            <button class="btn btn-icon icon-muted"><i class="fa-solid fa-link"></i></button>
+                        <button class="btn btn-icon icon-muted"><i class="fa-solid fa-face-smile"></i></button>
+                        </div>
+
+                        <button class="btn btn-secondary "> تعليق</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    
+</body>
+</html>

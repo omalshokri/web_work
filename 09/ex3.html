@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة مدينة غزة التاريخية</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 17px;
+        background-color: #f4f6f4;
+        margin: 0;
+        padding: 10px;
+      }
+
+      .grid-container {
+        display: grid;
+        grid-template-areas: 
+        'header' 
+        'menu'
+        'content'
+        'facts'
+        'footer';
+        gap: 15px;
+        background-color: white;
+        padding: 15px;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      }
+      .header {
+        grid-area: header;
+        background-color: #006643; 
+        text-align: center;
+        color: #ffffff;
+        padding: 15px;
+        border-radius: 6px;
+      }
+      .header > h1 {
+        font-size: 36px;
+        margin: 0;
+      }
+      .menu {
+        grid-area: menu;
+      }
+      .menu ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+      }
+      .menu li {
+        padding: 12px;
+        margin-bottom: 8px;
+        background-color: #d1a153; 
+        color: #ffffff;
+        border-radius: 5px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 0.3s;
+      }
+      .menu li:hover {
+        background-color: #b08237; 
+      }
+      .content {
+        grid-area: content;
+        padding: 10px;
+      }
+      .content > h1 {
+        font-size: 28px;
+        margin-top: 0;
+        color: #2c3e50;
+        border-bottom: 2px solid #006643;
+        padding-bottom: 5px;
+      }
+      .content > p {
+        line-height: 1.7;
+        color: #4f5f6f;
+        margin-bottom: 12px;
+      }
+      .facts {
+        grid-area: facts;
+        border: 2px dashed #d1a153;
+        background-color: #fdfbf7;
+        padding: 15px;
+        border-radius: 6px;
+      }
+      .facts > h2 {
+        font-size: 20px;
+        margin-top: 0;
+        color: #006643;
+      }
+      .facts ul {
+        padding-right: 20px; 
+      }
+      .facts li {
+        margin-bottom: 8px;
+        color: #555;
+        line-height: 1.5;
+      }
+      .footer {
+        grid-area: footer;
+        background-color: #2c3e50;
+        color: #ffffff;
+        text-align: center;
+        padding: 15px;
+        border-radius: 6px;
+        font-size: 14px;
+      }
+
+      @media (min-width: 600px) {
+        .grid-container{
+          grid-template-columns: repeat(6, 1fr);
+          grid-template-areas:none;
+        }
+        .header{grid-area: 1/span 6;}
+        .menu{grid-area: 2/span 1;}
+        .content{grid-area: 2/span 5;}
+        .facts{grid-area: 3/span 6;}
+        .footer{grid-area: 4/span 6;} 
+      }
+
+      @media (min-width: 768px) {
+        /* .grid-container{
+          grid-template-columns: repeat(6, 1fr);
+          grid-template-areas:none;
+        } */
+        .header{grid-area: 1/span 6;}
+        .menu{grid-area: 2/span 1;}
+        .content{grid-area: 2/span 4;}
+        .facts{grid-area: 2/span 1;}
+        .footer{grid-area: 3/span 6;} 
+      }
+
+    </style>
+  </head>
+
+  <body>
+
+    <div class="grid-container">
+
+      <div class="header">
+        <h1>غزة العزة</h1>
+      </div>
+
+      <div class="menu">
+        <ul>
+          <li>تاريخ غزة</li>
+          <li>المعالم الأثرية</li>
+          <li>بحر غزة</li>
+          <li>المأكولات الشعبية</li>
+        </ul>
+      </div>
+
+      <div class="content">
+        <h1>العراقة والتاريخ</h1>
+        <p>تعتبر مدينة غزة كبرى مدن قطاع غزة، وهي واحدة من أقدم المدن في العالم وأكثرها عراقة تاريخية عبر العصور.</p>
+        <p>تتميز المدينة بتقسيمها الرائع بين البلدة القديمة التي تحتضن المعالم الأثرية التاريخية مثل "المسجد العمري الكبير" و"كنيسة القديس برفيليوس"، وبين الأحياء الحديثة الممتدة لتلتقي بساحل البحر الممتد.</p>
+        <p>تقع غزة على امتداد الساحل الشرقي للبحر الأبيض المتوسط، مما جعلها تاريخياً جسراً تجارياً وبوابة قارة آسيا إلى أفريقيا.</p>
+      </div>  
+
+      <div class="facts">
+        <h2>حقائق سريعة:</h2>
+        <ul>
+          <li>تأسست غزة على يد الكنعانيين في الألف الخامس قبل الميلاد.</li>
+          <li>تُعرف تاريخياً باسم "غزة هاشم" نسبة لقبر جد الرسول ﷺ هاشم بن عبد مناف فيها.</li>
+        </ul>
+      </div>
+
+      <div class="footer">
+        <p>قم بتصغير وتكبير نافذة المتصفح، أو اضغط F12 ثم اختر أيقونة الهاتف لمشاهدة التجاوب السحري!</p>
+      </div>
+        
+    </div>
+
+  </body>
+</html>

@@ -1,0 +1,14 @@
+/* التصميم الافتراضي (الوضع المضيء) */
+body {
+    background-color: white;
+    color: black;
+
+    transition: all 1s ease; /* لجعل انتقال اللون ناعماً */
+}
+
+.dark{
+    background-color: black;
+    color: white;
+}
+
+

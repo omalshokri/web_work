@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تخطيط الشبكة Grid Display</title>
+    <style>
+        body
+{
+max-width: 1250px;
+margin: 0 auto;
+}
+
+h2{
+    font-family: sans-serif;
+    color: #111827;
+    font-size: 24px;
+    margin: 50px 0 20px 0;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    
+    flex-wrap: wrap;
+ 
+}
+.card{
+    font-family: sans-serif;
+    max-width: 300px;
+    /* border: 1px solid #ccc; */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 24px;
+}
+
+
+
+.card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-body{
+    padding: 20px;
+}
+
+.tag{
+    color: #2563eb;
+  font-size: 12px;
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.card-body h1{
+    margin: 0 0 10px 0;
+    font-size: 20px;
+    color:#111827;
+}
+
+.card-body p {
+  font-size: 14px;
+  color: #4b5563;
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+.card-body a {
+  text-decoration: none;
+    color: #2563eb;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.gallary-container{
+  
+
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.photo{
+  height: 200px;
+  display: flex;
+  background-color: #2563eb;
+  color: white;
+  font-size: 20px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  overflow: hidden;
+}
+    </style>
+</head>
+<body>
+
+    <h2>Photo Gallery</h2>
+    <div class="gallary-container">
+        <div class="photo">
+            <img src="img/image.png" alt="Photo 1">
+        </div>
+        <div class="photo">
+            <img src="img/image.png" alt="Photo 2">
+        </div>
+        <div class="photo">
+            <img src="img/image.png" alt="Photo 3">
+        </div>
+        <div class="photo">
+            <img src="img/image.png" alt="Photo 4">
+        </div>
+        <div class="photo">
+            <img src="img/image.png" alt="Photo 5">
+        </div>
+        <div class="photo">
+            <img src="img/image.png" alt="Photo 6">
+        </div>
+    </div>
+
+    <h2>News</h2>
+    <div class="container">   
+        <div class="card">
+            <img src="img/image.png" alt="News" >
+
+            <div class="card-body">
+                <p class="tag">IT</p>
+                <h1>AI Last News</h1>
+                <p>AI is changing the world, and we are here to keep you updated with the latest news in the field of artificial intelligence. Stay informed and stay ahead!</p>
+                <p>Stay informed and stay ahead!</p>
+
+                <a href="#">Read More</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="img/image.png" alt="News" >
+
+            <div class="card-body">
+                <p class="tag">IT</p>
+                <h1>AI Last News</h1>
+                <p>AI is changing the world, and we are here to keep you updated with the latest news in the field of artificial intelligence. Stay informed and stay ahead!</p>
+                <p>AI is changing the world, and we are here to keep you updated with the latest news in the field of artificial intelligence. Stay informed and stay ahead!</p>
+
+                <a href="#">Read More</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="img/image.png" alt="News" >
+
+            <div class="card-body">
+                <p class="tag">IT</p>
+                <h1>AI Last News</h1>
+                <p>AI is changing the world, and we are here to keep you updated with the latest news in the field of artificial intelligence. Stay informed and stay ahead!</p>
+
+                <a href="#">Read More</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="img/image.png" alt="News" >
+
+            <div class="card-body">
+                <p class="tag">IT</p>
+                <h1>AI Last News</h1>
+                <p>AI is changing the world, and we are here to keep you updated with the latest news in the field of artificial intelligence. Stay informed and stay ahead!</p>
+
+                <a href="#">Read More</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="img/image.png" alt="News" >
+
+            <div class="card-body">
+                <p class="tag">IT</p>
+                <h1>AI Last News</h1>
+                <p>AI is changing the world, and we are here to keep you updated with the latest news in the field of artificial intelligence. Stay informed and stay ahead!</p>
+
+                <a href="#">Read More</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
